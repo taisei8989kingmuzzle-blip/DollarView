@@ -1,18 +1,20 @@
-# React + Vite
+#What this app does
+It's an app that helps the users track their spending habits
+It simply analyzes, categorizes, and compute data from the receipts the users uploaded
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+#Tools involved
+Groq powers this app's receipt-analyzing function, where it review the receipt image the users uploaded and obtain data such as total expense and expense category from it. 
 
-Currently, two official plugins are available:
+Throughout the development of the app, the following concepts are involved:
+-React
+-JavaScript
+-html
+-css
+-Groq-api
+-ChatGPT
+-frontend
+-backend
+-gitignore
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The development of the UI and some parts in backend of the app is assisted by ChatGPT, where it contributed in creating attractive interface, and teaching me the connection between the server and Groq.
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# DollarView
-It's an app that allows the user to view their spending habit in a glance
