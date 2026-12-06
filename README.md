@@ -18,3 +18,6 @@ Throughout the development of the app, the following concepts are involved:
 
 The development of the UI and some parts in backend of the app is assisted by ChatGPT, where it contributed in creating attractive interface, and teaching me the connection between the server and Groq.
 
+# How to start using this app
+Access the link:
+https://dollar-view.vercel.app
