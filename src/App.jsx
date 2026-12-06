@@ -80,8 +80,10 @@ function App() {
 
 
               
-       setChangeBetweenMonths(totalExpense.toFixed(2) - Number(previousMonthTotalExpenseUpdated).toFixed(2));
-       
+      useEffect(() => {
+      setChangeBetweenMonths(totalExpense.toFixed(2) - Number(previousMonthTotalExpenseUpdated).toFixed(2));
+      }
+      );
     }
 
     async function sendReceiptToServer(file)  {
@@ -257,7 +259,7 @@ function App() {
             </div>
         )}
 
-        <div className="panel insight-panel">
+        {/* <div className="panel insight-panel">
             <div className="panel-header">
               <h2>DollarView insight</h2>
               <TrendingUp size={20} />
@@ -284,7 +286,7 @@ function App() {
             
 
             
-          </div>
+          </div> */}
 
           
       </main>
