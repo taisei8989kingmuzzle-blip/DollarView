@@ -93,7 +93,7 @@ function App() {
           try {
             const base64 = reader.result.split(",")[1];
 
-            const response = await fetch("http://localhost:3000/analyze-receipt", {
+            const response = await fetch(" https://dollarview-backend.onrender.com/analyze-receipt", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"
